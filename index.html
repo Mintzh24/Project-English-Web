@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heariva Listening Web</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar container">
+            <div class="logo">
+                <i class="fa-solid fa-ear-listen"></i> Heariva<span>Listening</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#levels">Levels</a></li>
+                    <li><a href="#topics">Topics</a></li>
+                    <li><a href="#features">Features</a></li>
+                </ul>
+            </nav>
+            <a href="#levels" class="btn btn-primary">Mulai Belajar</a>
+        </div>
+    </header>
+
+    <section class="hero container">
+        <div class="hero-text">
+            <h1>Improve Your Listening Skills the <span>Fun Way!</span> 🎧</h1>
+            <p>Belajar bahasa Inggris lewat musik, series, dan percakapan sehari-hari dengan kosakata yang mudah dipahami. Atur kecepatan audiomu sendiri!</p>
+            <div class="hero-buttons">
+                <a href="#levels" class="btn btn-primary btn-lg">Pilih Levelmu</a>
+                <a href="#topics" class="btn btn-secondary btn-lg">Lihat Topik</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="mock-player">
+                <div class="player-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <div class="player-content">
+                    <i class="fa-solid fa-circle-play play-icon"></i>
+                    <p class="track-title">Daily Conversation: Talking about Hobbies</p>
+                    <div class="audio-controls-mock">
+                        <span>Speed: 1.0x</span>
+                        <span>Subtitle: ON</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="levels" class="levels-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pilih Level Belajarmu</h2>
+                <p>Sesuaikan dengan kemampuan listening kamu saat ini</p>
+            </div>
+            <div class="level-cards">
+                <div class="card card-beginner">
+                    <div class="card-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <h3>Beginner</h3>
+                    <p>Kosakata umum sehari-hari, tempo audio lambat, instruksi & terjemahan sangat jelas.</p>
+                    <a href="#" class="btn btn-card">Pilih</a>
+                </div>
+                <div class="card card-intermediate">
+                    <div class="card-icon"><i class="fa-solid fa-tree"></i></div>
+                    <h3>Intermediate</h3>
+                    <p>Topik seputar kampus & budaya, kosakata mulai bervariasi dengan kecepatan normal.</p>
+                    <a href="#" class="btn btn-card">Pilih</a>
+                </div>
+                <div class="card card-advanced">
+                    <div class="card-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h3>Advanced</h3>
+                    <p>Aksen beragam dari klip film/series nyata, latihan mengasah pemahaman penuh.</p>
+                    <a href="#" class="btn btn-card">Pilih</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section container">
+        <div class="section-title">
+            <h2>Fitur Seru di Heariva</h2>
+            <p>Bikin belajar listening nggak ngebosenin dan gampang paham!</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-item">
+                <i class="fa-solid fa-gauge-high"></i>
+                <h4>Kontrol Kecepatan Audio</h4>
+                <p>Bisa diatur melambat atau normal biar kamu tanggap setiap kata.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-closed-captioning"></i>
+                <h4>Subtitle & Terjemahan</h4>
+                <p>Bantuan teks interaktif di audio maupun instruksi soal.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-pen-to-square"></i>
+                <h4>Variasi Model Soal</h4>
+                <p>Multiple choice, matching word, hingga missing word (fill in the blank).</p>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-comments-text"></i>
+                <h4>Instant Feedback</h4>
+                <p>Salah menjawab? Jangan khawatir, langsung ada koreksi dan pembahasannya!</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="topics" class="topics-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Kategori Topik Seru</h2>
+                <p>Belajar dari konteks dunia nyata yang sesuai dengan modul belajarmu</p>
+            </div>
+            <div class="topics-grid">
+                <a href="hobbies.html" class="topic-card-link">
+                    <div class="topic-box">
+                        <i class="fa-solid fa-gamepad"></i>
+                        <h3>Hobbies</h3>
+                        <p>Percakapan seputar hobi, liburan (holiday), olahraga (sport), hingga artis favorit.</p>
+                    </div>
+                </a>
+                <a href="environment.html" class="topic-card-link">
+                    <div class="topic-box">
+                        <i class="fa-solid fa-building-columns"></i>
+                        <h3>Environment</h3>
+                        <p>Topik seru mengenai lingkungan sekitar dan kehidupan sehari-hari di area Universitas.</p>
+                    </div>
+                </a>
+                <a href="culture.html" class="topic-card-link">
+                    <div class="topic-box">
+                        <i class="fa-solid fa-earth-americas"></i>
+                        <h3>Culture</h3>
+                        <p>Mengenal kebudayaan, kebiasaan unik, dan karakteristik dari berbagai negara.</p>
+                    </div>
+                </a>
+                <a href="relationship.html" class="topic-card-link">
+                    <div class="topic-box">
+                        <i class="fa-solid fa-heart"></i>
+                        <h3>Relationship</h3>
+                        <p>Pembahasan hangat seputar hubungan cinta (love), kedekatan keluarga (family), dan pertemanan.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Heariva Listening Web. Dibuat dengan konsep ceria & interaktif.</p>
+            <div class="footer-links">
+                <span>Reference: elllo.org</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,350 @@
+/* --- PALET WARNA (Brown, Cream, Accent) --- */
+:root {
+    --bg-cream-light: #fdfaf6;
+    --bg-cream-dark: #f5eedc;
+    --primary-brown: #8B5A2B;
+    --secondary-brown: #bc8f8f;
+    --text-dark: #4a3b32;
+    --text-light: #ffffff;
+    --accent-orange: #e07a5f;
+    --card-bg: #ffffff;
+}
+
+/* --- RESET & DASAR --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: var(--bg-cream-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- TOMBOL --- */
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primary {
+    background-color: var(--primary-brown);
+    color: var(--text-light);
+    box-shadow: 0 4px 15px rgba(139, 90, 43, 0.3);
+}
+
+.btn-primary:hover {
+    background-color: var(--text-dark);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: var(--bg-cream-dark);
+    color: var(--primary-brown);
+    font-size: 0.9rem;
+}
+
+.btn-secondary:hover {
+    background-color: var(--secondary-brown);
+    color: white;
+}
+
+/* --- NAVBAR --- */
+header {
+    background-color: var(--card-bg);
+    padding: 1.2rem 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-brown);
+}
+
+.logo span { color: var(--accent-orange); }
+.logo i { margin-right: 6px; }
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.nav-links a.active { color: var(--primary-brown); }
+
+/* --- HEADER ZONE --- */
+.zone-header {
+    text-align: center;
+    padding: 2.5rem 0 1.5rem 0;
+}
+
+.zone-badge {
+    background-color: var(--primary-brown);
+    color: white;
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 30px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.zone-header h1 {
+    font-size: 2.2rem;
+}
+
+/* --- GRID PILIH KOTAK STAGE (LEVEL SELECT) --- */
+.stage-selector-zone {
+    margin-bottom: 2rem;
+}
+
+.stage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.stage-card {
+    background: var(--card-bg);
+    border: 3px solid var(--bg-cream-dark);
+    padding: 1.5rem;
+    border-radius: 18px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    position: relative;
+}
+
+.stage-status {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--secondary-brown);
+    margin-bottom: 0.4rem;
+}
+
+.stage-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.2rem;
+}
+
+.stage-meta {
+    font-size: 0.85rem;
+    color: #8a7a70;
+}
+
+.stage-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--secondary-brown);
+}
+
+/* Kotak Aktif Dipilih */
+.stage-card.active {
+    border-color: var(--primary-brown);
+    background-color: #fdfaf6;
+    box-shadow: 0 8px 20px rgba(139, 90, 43, 0.12);
+}
+
+.stage-card.active::after {
+    content: '🎯 Active';
+    position: absolute;
+    bottom: -11px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary-brown);
+    color: white;
+    padding: 2px 10px;
+    font-size: 0.7rem;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+/* --- MEKANISME HIDDEN/SHOW STAGE --- */
+.stage-content {
+    display: none;
+    animation: fadeStage 0.35s ease-in-out;
+}
+
+.stage-content.active {
+    display: block;
+}
+
+@keyframes fadeStage {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- ARENA SOAL (PLAYGROUND) --- */
+.game-playground {
+    padding-bottom: 4rem;
+}
+
+.quest-box-header {
+    background-color: var(--card-bg);
+    padding: 1.5rem 2rem;
+    border-radius: 16px 16px 0 0;
+    border-bottom: 2px solid var(--bg-cream-dark);
+}
+
+.quest-box-header h2 {
+    font-size: 1.5rem;
+}
+
+.text-green { color: #52b788; }
+.text-yellow { color: #f4a261; }
+.text-red { color: #e63946; }
+
+/* PEMUTAR AUDIO GAME */
+.game-audio-player {
+    background-color: var(--text-dark);
+    padding: 1.2rem;
+    color: white;
+}
+
+.player-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.game-audio-player audio {
+    width: 100%;
+}
+
+/* FORM KUIS & JAWABAN */
+.game-quiz-form {
+    background-color: var(--card-bg);
+    padding: 2rem;
+    border-radius: 0 0 16px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+
+.game-question-card {
+    background: var(--bg-cream-light);
+    border: 2px solid var(--bg-cream-dark);
+    padding: 1.2rem;
+    border-radius: 12px;
+}
+
+.q-number {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--accent-orange);
+    margin-bottom: 0.3rem;
+}
+
+.game-question-card p {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+/* RE-DESIGN JAWABAN PILIHAN GANDA */
+.options-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.option-container {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 2px solid #e2dcd0;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.option-container input[type="radio"] {
+    display: none;
+}
+
+.option-mark {
+    width: 26px;
+    height: 26px;
+    border: 2px solid var(--bg-cream-dark);
+    border-radius: 6px;
+    display: inline-block;
+    text-align: center;
+    line-height: 22px;
+    margin-right: 12px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    background: var(--bg-cream-light);
+}
+
+.option-container:hover {
+    background-color: var(--bg-cream-light);
+    border-color: var(--secondary-brown);
+}
+
+.option-container:has(input[type="radio"]:checked) {
+    border-color: var(--primary-brown);
+    background-color: #fcf8f2;
+}
+
+.option-container:has(input[type="radio"]:checked) .option-mark {
+    background-color: var(--primary-brown);
+    color: white;
+    border-color: var(--primary-brown);
+}
+
+/* INPUT TEXT (MISSING WORD) */
+.game-text-input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid #e2dcd0;
+    border-radius: 10px;
+    font-family: inherit;
+}
+
+.game-text-input:focus {
+    outline: none;
+    border-color: var(--primary-brown);
+}
+
+.game-btn-submit {
+    align-self: flex-end;
+}
+
+/* RESPONSIVE LAYOUT */
+@media (max-width: 768px) {
+    .stage-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}

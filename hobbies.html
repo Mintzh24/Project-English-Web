@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heariva - Hobbies Quest</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght=400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="hobbies.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar container">
+            <div class="logo">
+                <i class="fa-solid fa-ear-listen"></i> Heariva<span>Listening</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#levels">Levels</a></li>
+                    <li><a href="index.html#topics" class="active">Topics</a></li>
+                </ul>
+            </nav>
+            <a href="index.html#topics" class="btn btn-secondary"><i class="fa-solid fa-arrow-left"></i> Peta Map</a>
+        </div>
+    </header>
+
+    <section class="zone-header container">
+        <div class="zone-badge"><i class="fa-solid fa-gamepad"></i> TOPIC ZONE</div>
+        <h1>Hobbies & Experience</h1>
+        <p>Pilih tingkat kesulitan stage di bawah untuk mulai menyelesaikan misi listening!</p>
+    </section>
+
+    <section class="stage-selector-zone container">
+        <div class="stage-grid">
+            <div class="stage-card active" data-stage="stage-beginner">
+                <div class="stage-status"><i class="fa-solid fa-star"></i> Stage 01</div>
+                <h3>Beginner</h3>
+                <span class="stage-meta">Level A1 - A2</span>
+            </div>
+            <div class="stage-card" data-stage="stage-intermediate">
+                <div class="stage-status"><i class="fa-solid fa-lock-open"></i> Stage 02</div>
+                <h3>Intermediate</h3>
+                <span class="stage-meta">Level B1 - B2</span>
+            </div>
+            <div class="stage-card" data-stage="stage-advanced">
+                <div class="stage-status"><i class="fa-solid fa-fire"></i> Stage 03</div>
+                <h3>Advanced</h3>
+                <span class="stage-meta">Level C1 - C2</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="game-playground container">
+        
+        <div id="stage-beginner" class="stage-content active">
+            <div class="quest-box-header">
+                <h2><i class="fa-solid fa-seedling text-green"></i> Mission: Hobbies & Interests (A1-A2)</h2>
+                <p>Dengarkan percakapan Lisa dan Anna, lalu selesaikan semua part tantangan di bawah ini!</p>
+            </div>
+            
+            <div class="game-audio-player">
+                <div class="player-label"><i class="fa-solid fa-volume-high"></i> Audio Player: Conversation between Lisa & Anna</div>
+                <audio controls>
+                    <source src="audio/audio for beginner (A1-A2).mp3" type="audio/mpeg">
+                    Browser kamu tidak mendukung pemutar audio ini.
+                </audio>
+            </div>
+
+            <form class="game-quiz-form" onsubmit="return false;">
+                <div class="section-quiz-title">Part A. Multiple Choice Questions</div>
+                <p class="section-instruction">Listen to the audio and choose the best answer (a, b, or c).</p>
+                
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 1 (00:44)</div>
+                    <p>Where are Lisa and Anna meeting?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="pa-q1" value="a"><span class="option-mark">a</span> At a local cafe</label>
+                        <label class="option-container"><input type="radio" name="pa-q1" value="b"><span class="option-mark">b</span> At the park</label>
+                        <label class="option-container"><input type="radio" name="pa-q1" value="c"><span class="option-mark">c</span> At Anna's house</label>
+                    </div>
+                </div>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 2 (00:44)</div>
+                    <p>What genre of book is Anna currently reading?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="pa-q2" value="a"><span class="option-mark">a</span> A history book</label>
+                        <label class="option-container"><input type="radio" name="pa-q2" value="b"><span class="option-mark">b</span> A mystery novel</label>
+                        <label class="option-container"><input type="radio" name="pa-q2" value="c"><span class="option-mark">c</span> A romantic story</label>
+                    </div>
+                </div>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 3 (01:24)</div>
+                    <p>How does Lisa learn how to paint?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="pa-q3" value="a"><span class="option-mark">a</span> She takes professional art classes.</label>
+                        <label class="option-container"><input type="radio" name="pa-q3" value="b"><span class="option-mark">b</span> She watches YouTube videos and practices at home.</label>
+                        <label class="option-container"><input type="radio" name="pa-q3" value="c"><span class="option-mark">c</span> Her mother teaches her.</label>
+                    </div>
+                </div>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 4 (02:08)</div>
+                    <p>What dish did Anna cook last week that she really enjoyed?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="pa-q4" value="a"><span class="option-mark">a</span> Italian pasta</label>
+                        <label class="option-container"><input type="radio" name="pa-q4" value="b"><span class="option-mark">b</span> Thai noodles</label>
+                        <label class="option-container"><input type="radio" name="pa-q4" value="c"><span class="option-mark">c</span> Chicken salad</label>
+                    </div>
+                </div>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 5 (02:44)</div>
+                    <p>Who is Anna's favorite singer mentioned in the talk?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="pa-q5" value="a"><span class="option-mark">a</span> Ed Sheeran</label>
+                        <label class="option-container"><input type="radio" name="pa-q5" value="b"><span class="option-mark">b</span> Taylor Swift</label>
+                        <label class="option-container"><input type="radio" name="pa-q5" value="c"><span class="option-mark">c</span> Coldplay</label>
+                    </div>
+                </div>
+
+                <div class="section-quiz-title">Part B. True or False</div>
+                <p class="section-instruction">Write T (True) or F (False) based on the conversation you heard.</p>
+
+                <div class="game-question-card row-layout">
+                    <p>1. Anna tries to read a little bit every single day.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="pb-q1" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="pb-q1" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="game-question-card row-layout">
+                    <p>2. Lisa painted some fruits from her kitchen last weekend.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="pb-q2" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="pb-q2" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="game-question-card row-layout">
+                    <p>3. Lisa usually prefers to cook simple and quick meals like pasta or salad.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="pb-q3" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="pb-q3" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="game-question-card row-layout">
+                    <p>4. Anna does not like listening to music while she is cooking in the kitchen.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="pb-q4" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="pb-q4" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="game-question-card row-layout">
+                    <p>5. Both Lisa and Anna enjoy taking a walk in the evening to relax.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="pb-q5" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="pb-q5" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="section-quiz-title">Part C. Note Completion / Gap-Fill Table</div>
+                <p class="section-instruction">Complete the table with NO MORE THAN TWO WORDS from the audio.</p>
+                
+                <div class="table-scroll-container">
+                    <table class="quiz-table">
+                        <thead>
+                            <tr>
+                                <th>Person</th>
+                                <th>Hobby</th>
+                                <th>Activity Details & Characteristics</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Anna</strong></td>
+                                <td>Reading</td>
+                                <td>Finds it calm and quiet; currently reading a (1) <input type="text" class="table-text-input" placeholder="Jawaban..."> novel.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Lisa</strong></td>
+                                <td>Painting</td>
+                                <td>Helps her relax; recently painted some (2) <input type="text" class="table-text-input" placeholder="Jawaban..."> from her garden.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Anna</strong></td>
+                                <td>Cooking</td>
+                                <td>Likes trying new (3) <input type="text" class="table-text-input" placeholder="Jawaban..."> on the weekends.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Lisa</strong></td>
+                                <td>Cooking</td>
+                                <td>Prefers simple dishes like pasta or (4) <input type="text" class="table-text-input" placeholder="Jawaban...">.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Anna</strong></td>
+                                <td>Music</td>
+                                <td>Likes to sing along to songs by (5) <input type="text" class="table-text-input" placeholder="Jawaban...">.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Lisa</strong></td>
+                                <td>Music</td>
+                                <td>Likes to listen to chill and relaxing songs by (6) <input type="text" class="table-text-input" placeholder="Jawaban...">.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="section-quiz-title">Part D. Matching Vocabulary</div>
+                <p class="section-instruction">Match the words on the left with their correct meanings on the right.</p>
+
+                <div class="matching-container">
+                    <div class="matching-words">
+                        <div class="vocab-item">
+                            <span>1. Free time</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="D">D</option>
+                                <option value="E">E</option>
+                            </select>
+                        </div>
+                        <div class="vocab-item">
+                            <span>2. Relax</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="D">D</option>
+                                <option value="E">E</option>
+                            </select>
+                        </div>
+                        <div class="vocab-item">
+                            <span>3. Recipe</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="D">D</option>
+                                <option value="E">E</option>
+                            </select>
+                        </div>
+                        <div class="vocab-item">
+                            <span>4. Usually</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="D">D</option>
+                                <option value="E">E</option>
+                            </select>
+                        </div>
+                        <div class="vocab-item">
+                            <span>5. Popular</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="D">D</option>
+                                <option value="E">E</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="matching-meanings">
+                        <div class="meaning-box"><strong>A.</strong> Instructions on how to make a specific food dish.</div>
+                        <div class="meaning-box"><strong>B.</strong> Liked by many people.</div>
+                        <div class="meaning-box"><strong>C.</strong> To feel calm and rest.</div>
+                        <div class="meaning-box"><strong>D.</strong> The time when you are not working or studying.</div>
+                        <div class="meaning-box"><strong>E.</strong> Something that happens most of the time.</div>
+                    </div>
+                </div>
+
+                <button type="button" class="btn btn-primary game-btn-submit">Submit Mission</button>
+            </form>
+        </div>
+
+        <div id="stage-intermediate" class="stage-content">
+            <div class="quest-box-header">
+                <h2><i class="fa-solid fa-tree text-yellow"></i> Mission: Hobbies Quest (B1-B2 Intermediate)</h2>
+                <p>Dengarkan panduan materi dari narator, lengkapi tugas rumpang, dan uji kemampuan kritismu!</p>
+            </div>
+
+            <div class="game-audio-player">
+                <div class="player-label"><i class="fa-solid fa-volume-high"></i> Audio Player: Hobbies Practice (B1-B2)</div>
+                <audio controls>
+                    <source src="audio/audio for intermediate (B1-B2).mp3" type="audio/mpeg">
+                    Browser kamu tidak mendukung pemutar audio ini.
+                </audio>
+            </div>
+
+            <form class="game-quiz-form" onsubmit="return false;">
+                <div class="section-quiz-title">Task 1: Multiple Choice Questions</div>
+                <p class="section-instruction">Listen to the audio and choose the correct answer (a, b, or c).</p>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 1 (00:17)</div>
+                    <p>Why does the speaker play football every weekend?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="int-pa-q1" value="a"><span class="option-mark">a</span> To prepare for a professional tournament.</label>
+                        <label class="option-container"><input type="radio" name="int-pa-q1" value="b"><span class="option-mark">b</span> To keep active and help them relax.</label>
+                        <label class="option-container"><input type="radio" name="int-pa-q1" value="c"><span class="option-mark">c</span> To teach their friends how to play.</label>
+                    </div>
+                </div>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 2 (00:43)</div>
+                    <p>How often does the speaker play football during the week?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="int-pa-q2" value="a"><span class="option-mark">a</span> Every single day.</label>
+                        <label class="option-container"><input type="radio" name="int-pa-q2" value="b"><span class="option-mark">b</span> Once or twice a week.</label>
+                        <label class="option-container"><input type="radio" name="int-pa-q2" value="c"><span class="option-mark">c</span> Only on Friday nights.</label>
+                    </div>
+                </div>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 3 (01:10)</div>
+                    <p>What did the speaker enjoy doing when they were younger?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="int-pa-q3" value="a"><span class="option-mark">a</span> Playing video games and baking.</label>
+                        <label class="option-container"><input type="radio" name="int-pa-q3" value="b"><span class="option-mark">b</span> Drawing and reading comic books.</label>
+                        <label class="option-container"><input type="radio" name="int-pa-q3" value="c"><span class="option-mark">c</span> Swimming and playing the guitar.</label>
+                    </div>
+                </div>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 4 (01:39)</div>
+                    <p>According to the speaker, when are indoor hobbies like gaming or painting best enjoyed?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="int-pa-q4" value="a"><span class="option-mark">a</span> When the weather is bad.</label>
+                        <label class="option-container"><input type="radio" name="int-pa-q4" value="b"><span class="option-mark">b</span> Early in the morning.</label>
+                        <label class="option-container"><input type="radio" name="int-pa-q4" value="c"><span class="option-mark">c</span> During school holidays.</label>
+                    </div>
+                </div>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 5 (03:09)</div>
+                    <p>What did the speaker recently learn to cook by watching YouTube videos?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="int-pa-q5" value="a"><span class="option-mark">a</span> Pizza</label>
+                        <label class="option-container"><input type="radio" name="int-pa-q5" value="b"><span class="option-mark">b</span> Soup</label>
+                        <label class="option-container"><input type="radio" name="int-pa-q5" value="c"><span class="option-mark">c</span> Pasta</label>
+                    </div>
+                </div>
+
+                <div class="section-quiz-title">Task 2: True or False</div>
+                <p class="section-instruction">Write T if the statement is True, and F if the statement is False based on the audio.</p>
+
+                <div class="game-question-card row-layout">
+                    <p>1. The speaker always watches movies at the cinema in the evenings.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="int-pb-q1" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="int-pb-q1" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="game-question-card row-layout">
+                    <p>2. The speaker currently has more free time to draw than they did in the past.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="int-pb-q2" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="int-pb-q2" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="game-question-card row-layout">
+                    <p>3. Outdoor hobbies like football are described as being good for one's health.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="int-pb-q3" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="int-pb-q3" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="game-question-card row-layout">
+                    <p>4. Hobbies are important because they can help people learn new skills.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="int-pb-q4" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="int-pb-q4" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="game-question-card row-layout">
+                    <p>5. The speaker's friends do not like playing video games or football.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="int-pb-q5" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="int-pb-q5" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="section-quiz-title">Task 3: Note Completion / Gap-Fill Table</div>
+                <p class="section-instruction">Complete the table below with NO MORE THAN TWO WORDS.</p>
+
+                <div class="table-scroll-container">
+                    <table class="quiz-table">
+                        <thead>
+                            <tr>
+                                <th>Activity / Hobby</th>
+                                <th>Timestamp</th>
+                                <th>Key Detail / Benefit Mentioned</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Football</strong></td>
+                                <td>[00:17]</td>
+                                <td>Helps the speaker stay (1) <input type="text" class="table-text-input intermediate-table" placeholder="Jawaban..."> and relaxed.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Watching Movies</strong></td>
+                                <td>[00:43]</td>
+                                <td>Done at home during the (2) <input type="text" class="table-text-input intermediate-table" placeholder="Jawaban...">.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Past Hobbies</strong></td>
+                                <td>[01:10]</td>
+                                <td>Drawing and reading (3) <input type="text" class="table-text-input intermediate-table" placeholder="Jawaban...">.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Indoor Hobbies</strong></td>
+                                <td>[01:39]</td>
+                                <td>Gaming and painting are useful when the (4) <input type="text" class="table-text-input intermediate-table" placeholder="Jawaban..."> is bad.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Recent Hobby</strong></td>
+                                <td>[03:09]</td>
+                                <td>Tried (5) <input type="text" class="table-text-input intermediate-table" placeholder="Jawaban..."> recently by watching YouTube videos.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Future Hobby</strong></td>
+                                <td>[03:39]</td>
+                                <td>Wants to learn how to play the (6) <input type="text" class="table-text-input intermediate-table" placeholder="Jawaban...">.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="section-quiz-title">Task 4: Vocabulary Matching</div>
+                <p class="section-instruction">Match the words from the audio on the left with their correct definitions on the right.</p>
+
+                <div class="matching-container">
+                    <div class="matching-words">
+                        <div class="vocab-item int-vocab-item">
+                            <span>1. Active</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="a">a</option>
+                                <option value="b">b</option>
+                                <option value="c">c</option>
+                                <option value="d">d</option>
+                                <option value="e">e</option>
+                            </select>
+                        </div>
+                        <div class="vocab-item int-vocab-item">
+                            <span>2. Relax</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="a">a</option>
+                                <option value="b">b</option>
+                                <option value="c">c</option>
+                                <option value="d">d</option>
+                                <option value="e">e</option>
+                            </select>
+                        </div>
+                        <div class="vocab-item int-vocab-item">
+                            <span>3. Skill</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="a">a</option>
+                                <option value="b">b</option>
+                                <option value="c">c</option>
+                                <option value="d">d</option>
+                                <option value="e">e</option>
+                            </select>
+                        </div>
+                        <div class="vocab-item int-vocab-item">
+                            <span>4. Recently</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="a">a</option>
+                                <option value="b">b</option>
+                                <option value="c">c</option>
+                                <option value="d">d</option>
+                                <option value="e">e</option>
+                            </select>
+                        </div>
+                        <div class="vocab-item int-vocab-item">
+                            <span>5. Future</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="a">a</option>
+                                <option value="b">b</option>
+                                <option value="c">c</option>
+                                <option value="d">d</option>
+                                <option value="e">e</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="matching-meanings">
+                        <div class="meaning-box"><strong>a.</strong> A state of balance or rest; to make or become less tense.</div>
+                        <div class="meaning-box"><strong>b.</strong> Energetic; participating in physical exercises or activities.</div>
+                        <div class="meaning-box"><strong>c.</strong> Not long ago; in the immediate past.</div>
+                        <div class="meaning-box"><strong>d.</strong> The ability to do something well, usually gained through practice.</div>
+                        <div class="meaning-box"><strong>e.</strong> A period of time that is to come after the present.</div>
+                    </div>
+                </div>
+
+                <div class="section-quiz-title">Task 5: Critical Thinking & Discussion</div>
+                <p class="section-instruction">Answer these questions to share your own thoughts.</p>
+                <div class="game-question-card" style="border-left: 4px solid #b5a499;">
+                    <p>1. The speaker mentions that hobbies are a good "break from school or work." Why is taking a break essential for our mental well-being?</p>
+                    <textarea class="table-text-input" style="width:100%; height:80px; margin-top:10px; padding:10px; font-family:inherit;" placeholder="Tulis opini bahasamu di sini..."></textarea>
+                </div>
+                <div class="game-question-card" style="border-left: 4px solid #b5a499;">
+                    <p>2. If you want to learn a new hobby today, would you prefer learning it by watching videos online (like the speaker did with cooking) or taking a physical class? Why?</p>
+                    <textarea class="table-text-input" style="width:100%; height:80px; margin-top:10px; padding:10px; font-family:inherit;" placeholder="Tulis opini bahasamu di sini..."></textarea>
+                </div>
+
+                <button type="button" class="btn btn-primary game-btn-submit">Submit Mission</button>
+            </form>
+        </div>
+
+        <div id="stage-advanced" class="stage-content">
+            <div class="quest-box-header">
+                <h2><i class="fa-solid fa-rocket text-red"></i> Mission: Hobbies and Health (B2-C1 Advanced)</h2>
+                <p>Analisis esai akademik mendengarkan dengan tingkat kosakata tinggi mengenai relasi hobi dan kesehatan fisik-mental.</p>
+            </div>
+
+            <div class="game-audio-player">
+                <div class="player-label"><i class="fa-solid fa-volume-high"></i> Audio Player: Hobbies and Health (C1)</div>
+                <audio controls>
+                    <source src="audio/audio for advanced (C1-C2).mp3" type="audio/mpeg">
+                    Browser kamu tidak mendukung pemutar audio ini.
+                </audio>
+            </div>
+
+            <form class="game-quiz-form" onsubmit="return false;">
+                
+                <div class="section-quiz-title">Task 1: Multiple Choice Questions</div>
+                <p class="section-instruction">Listen to the audio and choose the correct answer (a, b, or c).</p>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 1 (00:08)</div>
+                    <p>According to the speaker, what do creative activities like painting or writing help to foster?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="adv-pa-q1" value="a"><span class="option-mark">a</span> Physical stamina</label>
+                        <label class="option-container"><input type="radio" name="adv-pa-q1" value="b"><span class="option-mark">b</span> Emotional resilience</label>
+                        <label class="option-container"><input type="radio" name="adv-pa-q1" value="c"><span class="option-mark">c</span> Intellectual agility</label>
+                    </div>
+                </div>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 2 (00:45)</div>
+                    <p>What chemical is released during physical hobbies that helps reduce stress?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="adv-pa-q2" value="a"><span class="option-mark">a</span> Adrenaline</label>
+                        <label class="option-container"><input type="radio" name="adv-pa-q2" value="b"><span class="option-mark">b</span> Melatonin</label>
+                        <label class="option-container"><input type="radio" name="adv-pa-q2" value="c"><span class="option-mark">c</span> Endorphins</label>
+                    </div>
+                </div>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 3 (01:21)</div>
+                    <p>Intellectual hobbies, such as learning a new language, are described as a defense against:</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="adv-pa-q3" value="a"><span class="option-mark">a</span> Cardiovascular diseases</label>
+                        <label class="option-container"><input type="radio" name="adv-pa-q3" value="b"><span class="option-mark">b</span> Age-related cognitive decline</label>
+                        <label class="option-container"><input type="radio" name="adv-pa-q3" value="c"><span class="option-mark">c</span> Social isolation</label>
+                    </div>
+                </div>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 4 (02:01)</div>
+                    <p>Why are social hobbies like book clubs considered imperative for mental health?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="adv-pa-q4" value="a"><span class="option-mark">a</span> They foster a sense of community and belonging.</label>
+                        <label class="option-container"><input type="radio" name="adv-pa-q4" value="b"><span class="option-mark">b</span> They help people gain patience.</label>
+                        <label class="option-container"><input type="radio" name="adv-pa-q4" value="c"><span class="option-mark">c</span> They improve problem-solving skills.</label>
+                    </div>
+                </div>
+
+                <div class="game-question-card">
+                    <div class="q-number">Pertanyaan 5 (02:39)</div>
+                    <p>What is the speaker's main recommendation in the conclusion?</p>
+                    <div class="options-group">
+                        <label class="option-container"><input type="radio" name="adv-pa-q5" value="a"><span class="option-mark">a</span> People should only focus on physical sports.</label>
+                        <label class="option-container"><input type="radio" name="adv-pa-q5" value="b"><span class="option-mark">b</span> People must allocate time for hobbies to live a balanced life.</label>
+                        <label class="option-container"><input type="radio" name="adv-pa-q5" value="c"><span class="option-mark">c</span> People should avoid spending too much time on creative tasks.</label>
+                    </div>
+                </div>
+
+                <div class="section-quiz-title">Task 2: Fill in the Blanks</div>
+                <p class="section-instruction">Listen and complete the sentences with accurate words from the audio.</p>
+                <div class="game-question-card" style="line-height: 2rem;">
+                    <ol style="padding-left: 20px;">
+                        <li>Undertaking creative activities enables an individual to express emotions and cultivate patience and <input type="text" class="table-text-input advanced-blank" style="width:200px;" placeholder="Jawaban...">.</li>
+                        <li style="margin-top: 15px;">Physical activities like hiking or playing a sport improve cardiovascular health and enhanced <input type="text" class="table-text-input advanced-blank" style="width:200px;" placeholder="Jawaban...">.</li>
+                        <li style="margin-top: 15px;">Intellectual hobbies serve as excellent tools for cognitive <input type="text" class="table-text-input advanced-blank" style="width:200px;" placeholder="Jawaban...">.</li>
+                        <li style="margin-top: 15px;">Social hobbies provide essential opportunities for social interaction and building strong <input type="text" class="table-text-input advanced-blank" style="width:200px;" placeholder="Jawaban...">.</li>
+                        <li style="margin-top: 15px;">Diversifying one's hobbies contributes to <input type="text" class="table-text-input advanced-blank" style="width:200px;" placeholder="Jawaban..."> development.</li>
+                    </ol>
+                </div>
+
+                <div class="section-quiz-title">Task 3: True or False</div>
+                <p class="section-instruction">Write T if the statement is True, and F if the statement is False based on the audio.</p>
+
+                <div class="game-question-card row-layout">
+                    <p>1. Creative hobbies require a minimal amount of time and effort.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="adv-pb-q1" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="adv-pb-q1" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="game-question-card row-layout">
+                    <p>2. People who participate in physical hobbies often show better mental acuity and emotional stability.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="adv-pb-q2" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="adv-pb-q2" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="game-question-card row-layout">
+                    <p>3. Chess is mentioned as an example of a social hobby.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="adv-pb-q3" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="adv-pb-q3" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="game-question-card row-layout">
+                    <p>4. Learning from diverse viewpoints in social activities helps foster empathy.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="adv-pb-q4" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="adv-pb-q4" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="game-question-card row-layout">
+                    <p>5. The speaker believes that doing only one type of hobby is the best way to enrich life.</p>
+                    <div class="tf-buttons">
+                        <label class="tf-container"><input type="radio" name="adv-pb-q5" value="T"><span>T</span></label>
+                        <label class="tf-container"><input type="radio" name="adv-pb-q5" value="F"><span>F</span></label>
+                    </div>
+                </div>
+
+                <div class="section-quiz-title">Task 4: Vocabulary Matching</div>
+                <p class="section-instruction">Match the words from the audio on the left with their correct definitions on the right.</p>
+
+                <div class="matching-container">
+                    <div class="matching-words">
+                        <div class="vocab-item adv-vocab-item">
+                            <span>1. Resilience</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="a">a</option>
+                                <option value="b">b</option>
+                                <option value="c">c</option>
+                                <option value="d">d</option>
+                                <option value="e">e</option>
+                            </select>
+                        </div>
+                        <div class="vocab-item adv-vocab-item">
+                            <span>2. Stamina</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="a">a</option>
+                                <option value="b">b</option>
+                                <option value="c">c</option>
+                                <option value="d">d</option>
+                                <option value="e">e</option>
+                            </select>
+                        </div>
+                        <div class="vocab-item adv-vocab-item">
+                            <span>3. Acuity</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="a">a</option>
+                                <option value="b">b</option>
+                                <option value="c">c</option>
+                                <option value="d">d</option>
+                                <option value="e">e</option>
+                            </select>
+                        </div>
+                        <div class="vocab-item adv-vocab-item">
+                            <span>4. Imperative</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="a">a</option>
+                                <option value="b">b</option>
+                                <option value="c">c</option>
+                                <option value="d">d</option>
+                                <option value="e">e</option>
+                            </select>
+                        </div>
+                        <div class="vocab-item adv-vocab-item">
+                            <span>5. Holistic</span>
+                            <select class="vocab-select">
+                                <option value="">_____</option>
+                                <option value="a">a</option>
+                                <option value="b">b</option>
+                                <option value="c">c</option>
+                                <option value="d">d</option>
+                                <option value="e">e</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="matching-meanings">
+                        <div class="meaning-box"><strong>a.</strong> Mental sharpness or keenness.</div>
+                        <div class="meaning-box"><strong>b.</strong> The ability to recover quickly from difficulties.</div>
+                        <div class="meaning-box"><strong>c.</strong> Relating to the whole person rather than just parts.</div>
+                        <div class="meaning-box"><strong>d.</strong> The physical or mental strength to sustain prolonged effort.</div>
+                        <div class="meaning-box"><strong>e.</strong> Extremely important or crucial.</div>
+                    </div>
+                </div>
+
+                <div class="section-quiz-title">Task 5: Critical Thinking & Discussion</div>
+                <p class="section-instruction">Provide professional academic viewpoints for these open-ended questions.</p>
+                <div class="game-question-card" style="border-left: 4px solid #e63946;">
+                    <p>1. Why do you think modern life makes it difficult for people to allocate time for hobbies?</p>
+                    <textarea class="table-text-input" style="width:100%; height:80px; margin-top:10px; padding:10px; font-family:inherit;" placeholder="Tulis esai tanggapanmu di sini..."></textarea>
+                </div>
+                <div class="game-question-card" style="border-left: 4px solid #e63946;">
+                    <p>2. If you had to choose one new hobby to start next week (either creative, physical, intellectual, or social), which one would you choose and why?</p>
+                    <textarea class="table-text-input" style="width:100%; height:80px; margin-top:10px; padding:10px; font-family:inherit;" placeholder="Tulis esai tanggapanmu di sini..."></textarea>
+                </div>
+
+                <button type="button" class="btn btn-primary game-btn-submit">Submit Mission</button>
+            </form>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
